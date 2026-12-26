@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+data/raw/
+data/cleaned/orders_cleaned.csv
+data/cleaned/refunds_cleaned.csv
+data/cleaned/orders_since_launch_enriched.csv
